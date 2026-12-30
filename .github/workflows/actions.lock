@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/deploy.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
-        - 'aws-actions/configure-aws-credentials@v6.3.2'
+        - 'aws-actions/configure-aws-credentials@v6.3.3'
     '.github/workflows/trending_people.yml':
         - 'snow-actions/nostr@v1.7.0'
     '.github/workflows/verify-lockfile.yml':
@@ -23,9 +23,9 @@ dependencies:
         commit: 'sha1-949feb2413d6458794dcd2491c4babbbce0c15c1'
         owner_id: 44036562
         repo_id: 189476904
-    'aws-actions/configure-aws-credentials@v6.3.2':
-        ref: 'v6.3.2'
-        commit: 'sha1-dc15517bef6b1d2dbba9c6871a971c61ecfbc08e'
+    'aws-actions/configure-aws-credentials@v6.3.3':
+        ref: 'v6.3.3'
+        commit: 'sha1-789683517d297d8e6dae7a179e3ab5483a61a739'
         owner_id: 57468012
         repo_id: 220391287
     'github/gh-actions-lock@verify/v0.5.1':
