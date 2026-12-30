@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - run: echo "tags=$(curl -sS https://api.nostr.band/v0/trending/profiles | jq -c '.profiles | map(["p", .pubkey])')" >> $GITHUB_ENV
-      - uses: snow-actions/nostr@v1.7.0
+      - uses: snow-actions/nostr@v2.0.0
         with:
           private-key: ${{ secrets.NOSTR_NSEC_TRENDING_PEOPLE }}
           relays: ${{ vars.NOSTR_RELAYS }}
