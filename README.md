@@ -24,6 +24,16 @@ This template does not include any kind of persistence (database). For more adva
 
 ### Deployment
 
+GitHub Actions deploys changes to Lambda from `main` automatically. The Deploy
+Lambda workflow can also be run manually from `main`. It uses the same default
+stage and Tokyo region as the local deployment. Configure the repository variable
+`AWS_DEPLOY_ROLE_ARN` with an AWS IAM role that permits deployments and trusts the
+GitHub OIDC subject `repo:SnowCait/nostr-bots:ref:refs/heads/main` (audience
+`sts.amazonaws.com`), and the repository secret `SERVERLESS_ACCESS_KEY` for
+Serverless Framework authentication.
+
+To deploy locally:
+
 ```
 $ serverless deploy
 ```
