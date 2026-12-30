@@ -4,7 +4,7 @@ frameworkVersion: "4"
 provider:
   name: aws
   region: ap-northeast-1
-  runtime: nodejs22.x
+  runtime: nodejs24.x
   memorySize: 256
   architecture: arm64
   iam:
@@ -59,7 +59,6 @@ functions:
           path: /req
           method: post
     timeout: 15
-    runtime: nodejs24.x
   search:
     handler: handlers/search.handler
     layers:
@@ -69,7 +68,6 @@ functions:
           path: /search
           method: post
     timeout: 15
-    runtime: nodejs24.x
   random_image_register:
     handler: handlers/random_image.register
     layers:
@@ -90,7 +88,6 @@ functions:
     timeout: 15
   publish:
     handler: handlers/publish.handler
-    runtime: nodejs24.x
     events:
       - httpApi:
           path: /
