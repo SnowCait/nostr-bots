@@ -35,7 +35,7 @@ jobs:
         with:
           node-version: '24'
       - run: npm ci
-      - uses: aws-actions/configure-aws-credentials@v6.3.2
+      - uses: aws-actions/configure-aws-credentials@v6.3.3
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
           aws-region: ap-northeast-1
