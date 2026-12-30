@@ -2,8 +2,8 @@ import { getEventHash, getPublicKey, getSignature } from 'nostr-tools';
 import 'websocket-polyfill'
 import { getSeckey, replyTags } from '../libs/nostr.js';
 import { shuffle } from '../libs/array.js';
-import mahjongEmojis from '../resources/mahjong_emojis.json' assert { type: 'json' }
-import mahjongEmojiKeys from '../resources/mahjong_emoji_keys.json' assert { type: 'json' }
+import mahjongEmojis from '../resources/mahjong_emojis.json' with { type: 'json' }
+import mahjongEmojiKeys from '../resources/mahjong_emoji_keys.json' with { type: 'json' }
 
 const nsecKey = 'nostr-test-bot-nsec';
 const customEmojiMode = true
